@@ -1,0 +1,2 @@
+## Game Information:
+I currently intend to make an endless-runner-style 2D platforming game with simple one-button controls. Played in landscape mode, the player taps the screen to swap gravity between forcing towards the bottom or top of the screen, and move between procedurally generated platforms and obstacles. It would be an arcade-style high-score setting game, gradually increasing the speed of gameplay to increase the difficulty of the game. It will keep an all-ages audience due to its simple gameplay and light theming to broaden the audience as much as possible.
